@@ -131,7 +131,7 @@ fun UnofficialBuildDialog(
 
     val categoryColor = if (isUnofficialDetected) alertRed else warningAmber
     val categoryText = if (isUnofficialDetected) {
-        stringResource(R.string.security_advisory_category_untrusted)
+        stringResource(R.string.security_advisory_category_daily)
     } else {
         stringResource(R.string.security_advisory_category_daily)
     }
