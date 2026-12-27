@@ -214,15 +214,15 @@ fun UnofficialBuildDialog(
                         textColor = TextWhite
                     )
 
-                    if (isUnofficialDetected && actualSha.isNotBlank() && actualSha != officialSha) {
-                        Spacer(modifier = Modifier.height(2.dp))
-                        Text(
-                            text = "SHA-256: $actualSha",
-                            fontFamily = FontFamily.Monospace,
-                            fontSize = 9.sp,
-                            color = alertRed,
-                            lineHeight = 12.sp
-                        )
+                    //if (isUnofficialDetected && actualSha.isNotBlank() && actualSha != officialSha) {
+                    //    Spacer(modifier = Modifier.height(2.dp))
+                    //    Text(
+                    //        text = "SHA-256: $actualSha",
+                    //        fontFamily = FontFamily.Monospace,
+                    //        fontSize = 9.sp,
+                    //        color = alertRed,
+                    //        lineHeight = 12.sp
+                    //    )
                     }
                 }
             }
