@@ -223,7 +223,7 @@ fun UnofficialBuildDialog(
                     //        color = alertRed,
                     //        lineHeight = 12.sp
                     //    )
-                    }
+                    //}
                 }
             }
 
