@@ -129,7 +129,7 @@ fun UnofficialBuildDialog(
     val alertRed = Color(0xFFFF453A)
     val telegramCyan = Color(0xFF26A5E4)
 
-    val categoryColor = if (isUnofficialDetected) alertRed else warningAmber
+    val categoryColor = if (isUnofficialDetected) warningAmber else warningAmber
     val categoryText = if (isUnofficialDetected) {
         stringResource(R.string.security_advisory_category_daily)
     } else {
