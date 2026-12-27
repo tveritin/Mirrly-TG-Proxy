@@ -494,14 +494,8 @@ chmod +x tools/build/build_native.sh
 ./tools/build/build_native.sh
 
 # 3. Сборка релизных пакетов APK
-./gradlew assembleRelease
-```
 
-Скомпилированные установочные пакеты формируются в директории `app/build/outputs/apk/release/`.
-
----
-
-Примечание от tveritin:
+-- Begin note by tveritin:
 Download and install: https://developer.android.com/studio?hl=ru
 
 On Linux:
@@ -516,8 +510,14 @@ Android Studio already installed...
 Java 17 already installed...
 set ANDROID_HOME=D:\Android\sdk\ (or your path)
 sdkmanager.bat --licenses
-./gradlew assembleRelease
+-- End note by tveritin
 
+./gradlew assembleRelease
+```
+
+Скомпилированные установочные пакеты формируются в директории `app/build/outputs/apk/release/`.
+
+---
 
 ## 12. График активности разработки
 
