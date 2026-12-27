@@ -494,6 +494,24 @@ chmod +x tools/build/build_native.sh
 ./tools/build/build_native.sh
 
 # 3. Сборка релизных пакетов APK
+
+-- Begin note by tveritin:
+Download and install: https://developer.android.com/studio?hl=ru
+
+On Linux:
+Android Studio already installed...
+Java https://file.cnxiaobai.com/Linux/Java/Oracle%20JDK/JDK%2017/
+apt install sdkmanager
+sdkmanager --licenses
+./gradlew assembleRelease
+
+On Windows:
+Android Studio already installed...
+Java 17 already installed...
+set ANDROID_HOME=D:\Android\sdk\ (or your path)
+sdkmanager.bat --licenses
+-- End note by tveritin
+
 ./gradlew assembleRelease
 ```
 
